@@ -1,0 +1,14 @@
+C:\Users\mudat\OneDrive\Desktop\Abc\obj\Debug\net8.0\Abc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mudat\OneDrive\Desktop\Abc\obj\Debug\net8.0\Abc.AssemblyInfoInputs.cache
+C:\Users\mudat\OneDrive\Desktop\Abc\obj\Debug\net8.0\Abc.AssemblyInfo.cs
+C:\Users\mudat\OneDrive\Desktop\Abc\obj\Debug\net8.0\Abc.csproj.CoreCompileInputs.cache
+C:\Users\mudat\OneDrive\Desktop\Abc\bin\Debug\net8.0\Abc.exe
+C:\Users\mudat\OneDrive\Desktop\Abc\bin\Debug\net8.0\Abc.deps.json
+C:\Users\mudat\OneDrive\Desktop\Abc\bin\Debug\net8.0\Abc.runtimeconfig.json
+C:\Users\mudat\OneDrive\Desktop\Abc\bin\Debug\net8.0\Abc.dll
+C:\Users\mudat\OneDrive\Desktop\Abc\bin\Debug\net8.0\Abc.pdb
+C:\Users\mudat\OneDrive\Desktop\Abc\obj\Debug\net8.0\Abc.dll
+C:\Users\mudat\OneDrive\Desktop\Abc\obj\Debug\net8.0\refint\Abc.dll
+C:\Users\mudat\OneDrive\Desktop\Abc\obj\Debug\net8.0\Abc.pdb
+C:\Users\mudat\OneDrive\Desktop\Abc\obj\Debug\net8.0\Abc.genruntimeconfig.cache
+C:\Users\mudat\OneDrive\Desktop\Abc\obj\Debug\net8.0\ref\Abc.dll
